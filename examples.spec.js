@@ -90,7 +90,8 @@ describe('Fetching a berry from PokéAPI', () => {
             name:        'payapa-berry',
             growth_time: 18,
             };
-         actual.name = 'BOGUS!';  //simulate bad data to trigger an assertion failure
+         console.warn('    --> NOTE: Simulate bogus data in response to trigger an assertion failure!!! <--');
+         actual.name = 'BOGUS!';
          assertDeepStrictEqual(actual, expected, done);
          };
       fetchJson.get(url).then(handleData);
