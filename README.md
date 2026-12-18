@@ -55,13 +55,14 @@ describe('Star Wars API result for spaceship #3', () => {
 
    });
 ```
-Commands to run the above **Star Destroyer** example and others in [examples.spec.js](examples.spec.js):
+Commands to run the above **Star Destroyer** example and others in
+[spec/examples/spec.js](spec/examples/spec.js):
 ```shell
 $ cd assert-deep-strict-equal
 $ npm install
 $ npm run examples
 ```
-<img src=https://raw.githubusercontent.com/center-key/assert-deep-strict-equal/main/examples.png
+<img src=https://raw.githubusercontent.com/center-key/assert-deep-strict-equal/main/spec/examples/screenshot.png
 width=800 alt=screenshot>
 Note that the assertion failure does _not_ cause a timeout and the test case error is easy to see and interpret.&nbsp;
 The value of the `name` field is `"BOGUS!"` (red), but it was expected to be `"payapa-berry"` (green).

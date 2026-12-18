@@ -5,7 +5,7 @@
 //    $ cd assert-deep-strict-equal
 //    $ npm install
 //    $ npm test
-//    $ npx mocha examples.spec.js
+//    $ npx mocha spec/examples/spec.js
 //
 // *** Note ***
 // In your project, replace the "example use only" import with
@@ -13,7 +13,7 @@
 //    import { assertDeepStrictEqual } from 'assert-deep-strict-equal';
 
 // Imports
-import { assertDeepStrictEqual } from './dist/assert-deep-strict-equal.js';  //example use only
+import { assertDeepStrictEqual } from '../../dist/assert-deep-strict-equal.js';  //example use only
 import { fetchJson } from 'fetch-json';
 
 ////////////////////////////////////////////////////////////////////////////////
